@@ -56,7 +56,7 @@
     requestAnimationFrame(step);
   };
 
-  const revealTargets = document.querySelectorAll(".section-head, .card, .feature, .principles li, .company, .stack-group, .cert, .quote, .stat, .contact-card");
+  const revealTargets = document.querySelectorAll(".section-head, .card, .feature, .principles li, .company, .stack-group, .cert, .article-card, .quote, .stat, .contact-card");
   if (!reduceMotion && "IntersectionObserver" in window) {
     revealTargets.forEach((el) => el.classList.add("reveal"));
     const revealer = new IntersectionObserver((entries) => {
